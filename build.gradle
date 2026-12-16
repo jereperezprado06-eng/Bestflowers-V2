@@ -1,0 +1,22 @@
+plugins { id 'net.minecraftforge.gradle' version '[6.0,6.2)' }
+version = '1.0.0'
+group = 'com.bestflowers'
+def idioma = (project.findProperty('idioma') ?: 'es').toString()
+base { archivesName = "bestflowers-${idioma}" }
+def idiomaTxt = tasks.register('idiomaTxt') {
+    def f = layout.buildDirectory.file('gen/idioma.txt')
+    inputs.property('idioma', idioma)
+    outputs.file(f)
+    doLast { f.get().asFile.parentFile.mkdirs(); f.get().asFile.text = idioma }
+}
+processResources { dependsOn idiomaTxt; from(layout.buildDirectory.dir('gen')) }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client { workingDirectory project.file('run'); mods { bestflowers { source sourceSets.main } } }
+    }
+}
+dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.3.0' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar { finalizedBy 'reobfJar' }

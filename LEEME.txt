@@ -1,0 +1,29 @@
+BESTFLOWERS - Forge 1.20.1
+
+COMPILAR (necesitas JDK 17 e internet)
+Opción A (una sola versión por vez): descarga el MDK de Forge 1.20.1, descomprímelo, reemplaza build.gradle,
+settings.gradle, gradle.properties y la carpeta src por los de este zip.
+En una terminal: gradlew build -Pidioma=es   (o -Pidioma=en para inglés; la primera vez tarda bastante)
+El mod queda en build/libs/bestflowers-es-1.0.0.jar (o -en-)
+
+Opción B (sin instalar nada): sube todo el contenido de la carpeta, incluida .github,
+a un repositorio de GitHub. Pestaña Actions > compilar > descarga bestflowers-jar: trae los DOS archivos, bestflowers-es (español) y bestflowers-en (inglés).
+
+INSTALAR: pon el .jar en la carpeta mods (en un servidor, en el servidor Y en cada jugador).
+
+PROBAR (con trucos): construye casa con cama, puerta y vidrio y usa /bestflowers visita
+/bestflowers vigilar   (te mira de lejos, de día y afuera)
+/bestflowers cazar      (aparece a 30 bloques y te persigue)
+/bestflowers reiniciar   detiene todo y vuelve al primer precio
+
+PAGAR: clic derecho al monstruo o a su puerta con el objeto en la mano, o tíraselo.
+PRECIOS: 1 diamante, 3 diamantes, 1 bloque de hierro, 10 diamantes,
+1 bloque de diamante, 3 bloques de diamante, netherite (1, 2, 3...)
+
+USA SOLO UNO de los dos .jar a la vez (tienen el mismo mod). Español pregunta 'eres jere?', inglés 'are you jere?'.
+La foto aparece sola en la pantalla en momentos al azar (cada unos 4 minutos, 1,5 segundos).
+
+SIN CASA: cada noche el monstruo elige a un jugador. Si no tiene casa cerca (cama, puerta y vidrio)
+o no está en ella, hay 30% de probabilidad de que aparezca a 30 bloques y lo persiga hasta matarlo.
+DE DÍA: de vez en cuando te mira quieto desde 28-40 bloques si estás afuera. Desaparece si te acercas
+a menos de 14 bloques, si lo miras 3 segundos, o a los 60 segundos.

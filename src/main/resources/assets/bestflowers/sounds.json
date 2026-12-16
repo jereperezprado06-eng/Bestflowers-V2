@@ -1,0 +1,4 @@
+{
+ "hola": {"sounds": [{"name": "bestflowers:hola", "stream": true}]},
+ "terror": {"sounds": [{"name": "bestflowers:terror", "stream": true}]}
+}
